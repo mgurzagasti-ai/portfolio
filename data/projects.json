@@ -1,5 +1,17 @@
 [
   {
+    "id": "santa-ana-bus",
+    "title": "Santa Ana Bus",
+    "type": "Aplicación móvil",
+    "description": "Desarrollo de una app para geolocalizar los colectivos de Santa Ana y consultar su ubicación en tiempo real en el mapa.",
+    "stack": [
+      "GPS",
+      "Geolocalización",
+      "Mapas"
+    ],
+    "status": "App desarrollada"
+  },
+  {
     "id": "yodaeventos",
     "title": "YodaEventos",
     "type": "https://yodas.vercel.app/",
