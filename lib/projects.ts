@@ -10,6 +10,7 @@ export type Project = {
   status: string;
   liveUrl?: string;
   repoUrl?: string;
+  downloadUrl?: string;
   image?: string;
 };
 

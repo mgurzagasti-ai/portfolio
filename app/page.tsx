@@ -183,8 +183,19 @@ export default async function Home() {
               </div>
               <div className={styles.projectFooter}>
                 <span>{project.status}</span>
-                {("liveUrl" in project || "repoUrl" in project) && (
+                {(project.liveUrl || project.repoUrl || project.downloadUrl) && (
                   <div className={styles.projectLinks}>
+                    {project.downloadUrl && (
+                      <a
+                        href={project.downloadUrl}
+                        target="_blank"
+                        rel="noreferrer"
+                        aria-label={`Descargar ${project.title} en Google Play`}
+                      >
+                        <Download size={15} />
+                        Descargar en Google Play
+                      </a>
+                    )}
                     {"liveUrl" in project && (
                       <a href={project.liveUrl} target="_blank" rel="noreferrer">
                         <ExternalLink size={15} />
@@ -198,7 +209,7 @@ export default async function Home() {
                       </a>
                     )}
                   </div>
-                    )}
+                )}
                 <div className={styles.stack}>
                   {project.stack.map((item) => (
                     <small key={item}>{item}</small>
